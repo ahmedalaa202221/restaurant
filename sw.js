@@ -2,8 +2,8 @@ self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 
 self.addEventListener('push',e=>{
-  let m={};try{m=e.data?e.data.json():{}}catch(_){m={title:'السنديان',body:e.data?e.data.text():''}}
-  e.waitUntil(self.registration.showNotification(m.title||'السنديان',{body:m.body||'',icon:'icon-192.png',badge:'icon-192.png',tag:m.id,dir:'rtl',lang:'ar',data:{url:m.url||'./',id:m.id}}));
+  let m={};try{m=e.data?e.data.json():{}}catch(_){m={title:'كلاسيك',body:e.data?e.data.text():''}}
+  e.waitUntil(self.registration.showNotification(m.title||'كلاسيك',{body:m.body||'',icon:'icon-192.png',badge:'icon-192.png',tag:m.id,dir:'rtl',lang:'ar',data:{url:m.url||'./',id:m.id}}));
 });
 
 self.addEventListener('notificationclick',e=>{
